@@ -1,0 +1,25 @@
+## Visual Studio / .NET
+.vs/
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.cache
+*.pdb
+*.log
+*.vspscc
+*.vssscc
+
+## NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+## OS
+.DS_Store
+Thumbs.db
