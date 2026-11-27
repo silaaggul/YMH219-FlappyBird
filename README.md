@@ -44,11 +44,13 @@ dotnet run --project FlappyBird
 
 ### Oyun
 
-![Oyun ekranı](screenshots/01-oyun.png)
+<img width="472" height="671" alt="WhatsApp Image 2026-11-27 at 21 02 54 2" src="https://github.com/user-attachments/assets/c99f6efd-0889-4066-830b-4d08aea0f937" />
+
 
 ### Game Over
 
-![Game Over](screenshots/02-gameover.png)
+<img width="475" height="666" alt="WhatsApp Image 2026-11-27 at 21 02 53 2" src="https://github.com/user-attachments/assets/f42cccc1-0243-40f3-8602-f5d6b45a596d" />
+
 
 ## Bilinen sınırlamalar
 
