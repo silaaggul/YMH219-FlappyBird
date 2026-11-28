@@ -1,6 +1,6 @@
 # YMH219-FlappyBird
 
-Windows Forms üzerinde geliştirilmiş Flappy Bird benzeri masaüstü oyunu. Kuş Space / Yukarı tuşu ile zıplar, yer çekimi ile düşer; borular sağdan sola akar. Engel veya zemine çarpınca oyun durur.
+Windows Forms üzerinde geliştirilmiş Flappy Bird benzeri masaüstü oyunu. Kuş Space / Yukarı tuşu ile zıplar, yer çekimi ile düşer; borular sağdan sola akar. Engel veya zemine çarpınca oyun durur
 
 **Öğrenci:** Sıla Ağgül  
 **Öğrenci No:** 250541020  
