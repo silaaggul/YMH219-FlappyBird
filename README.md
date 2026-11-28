@@ -12,7 +12,7 @@ Windows Forms üzerinde geliştirilmiş Flappy Bird benzeri masaüstü oyunu. Ku
 - Windows Forms
 - Visual Studio 2022
 
-Harici NuGet paketi yoktur
+Harici NuGet paketi yoktur.
 
 ## Temel özellikler
 
